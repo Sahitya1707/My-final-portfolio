@@ -17,7 +17,7 @@ export function Availability({ withNote = false, className = "" }: { withNote?: 
       />
       <span>
         <span className="font-medium">{LABEL[status]}</span>
-        {withNote && note ? <span className="text-muted"> — {note}</span> : null}
+        {withNote && note ? <span className="text-muted">. {note}</span> : null}
       </span>
     </p>
   );
