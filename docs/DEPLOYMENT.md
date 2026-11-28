@@ -86,7 +86,7 @@ The site's address is `https://sahityaneupane.com.np` (set in `content/site.ts`)
 
 1. The domain's DNS lives in Cloudflare (free plan). At register.com.np the domain's nameservers are set to the two Cloudflare nameservers shown in the Cloudflare dashboard under the domain's **Overview**. The .np registry approves nameserver changes by hand, which can take up to a day.
 2. The Cloudflare project serving the site has `sahityaneupane.com.np` and `www.sahityaneupane.com.np` attached as custom domains, so HTTPS certificates are issued automatically and free.
-3. `www` redirects to the bare domain.
+3. Both addresses serve the site; canonical links point search engines at the bare domain.
 
 Before this move the domain pointed at the old portfolio on Vercel. Nothing else (email etc.) used the domain.
 
