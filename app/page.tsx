@@ -71,7 +71,7 @@ export default function HomePage() {
                   ✓
                 </span>
                 <span>
-                  <strong className="font-medium">{a}</strong> <span className="text-muted">, {b}</span>
+                  <strong className="font-medium">{a}</strong><span className="text-muted">, {b}</span>
                 </span>
               </li>
             ))}
