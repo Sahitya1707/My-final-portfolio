@@ -5,6 +5,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sahitya-neupane",
   "compatibility_date": "2026-11-01",
+  // Lets Cloudflare build a preview link for every branch and pull request (`npx wrangler preview`).
+  "previews": {},
   "assets": {
     "directory": "./out",
     // /work/roadstar -> /work/roadstar/ (matches trailingSlash: true in next.config.mjs)
