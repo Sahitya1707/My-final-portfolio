@@ -64,7 +64,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
           <div className="grid gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">
               <p className="label mb-5">
-                <span className="text-signal">{String(index + 1).padStart(2, "0")}</span> — {project.category}
+                <span className="text-signal">{String(index + 1).padStart(2, "0")}</span> · {project.category}
                 {project.context ? ` · ${project.context}` : ""}
               </p>
               <h1 className="font-serif text-display-xl">{project.name}</h1>

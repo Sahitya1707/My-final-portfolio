@@ -12,11 +12,11 @@ export const site = {
   email: "neupanesahitya1@gmail.com",
 
   /**
-   * The address the site lives at. Update this once you know your Cloudflare Pages URL
-   * (or your own domain). It is used for canonical links, the sitemap and social previews.
+   * The address the site lives at. Your own domain (registered through register.com.np).
+   * It is used for canonical links, the sitemap and social previews.
    * NEXT_PUBLIC_SITE_URL, if set at build time, wins over this value.
    */
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sahitya-neupane.pages.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sahityaneupane.com.np",
 
   description:
     "Independent web developer in Ontario, Canada. I design and build fast, clear websites for small businesses, and web and mobile apps of my own.",

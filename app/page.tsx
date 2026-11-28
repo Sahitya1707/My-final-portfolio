@@ -71,7 +71,7 @@ export default function HomePage() {
                   ✓
                 </span>
                 <span>
-                  <strong className="font-medium">{a}</strong> <span className="text-muted">— {b}</span>
+                  <strong className="font-medium">{a}</strong> <span className="text-muted">, {b}</span>
                 </span>
               </li>
             ))}
@@ -179,12 +179,13 @@ export default function HomePage() {
           <div className="lg:col-span-7 lg:col-start-6">
             <p className="label mb-4">About</p>
             <h2 id="about-title" className="font-serif text-display-md">
-              One person, start to finish. You always talk to the person doing the work.
+              I&rsquo;ve been building for the web since 2021, and I still enjoy the small details.
             </h2>
             <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink/85">
-              I studied Interactive Media Design (Web) at Georgian College and have built websites professionally on
-              WordPress and full-stack apps with React, Next.js, Node.js and .NET. I care about sites that load fast,
-              read clearly and are easy for the owner to keep up to date.
+              I studied Interactive Media Design (Web) at Georgian College, build WordPress sites for real businesses,
+              and write full-stack apps with React, Next.js, Node.js and .NET. On the side I make my own products, like
+              Roadstar, an app for families logging teen driving hours. What I care about most is simple: sites that
+              load fast, read clearly and don&rsquo;t need babysitting.
             </p>
             <Link href="/about/" className="link mt-6 inline-block">
               More about me <span className="arrow">→</span>

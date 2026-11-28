@@ -78,13 +78,17 @@ You'll then see visits, top pages, countries and which sites sent people to you.
 
 ## 3. Point the site's URL at the right place
 
-If your final URL differs from `https://sahitya-neupane.pages.dev` (for example a `*.workers.dev` address or your own domain), update `url` in `content/site.ts` **or** set the `NEXT_PUBLIC_SITE_URL` build variable, then redeploy. This fixes canonical links, the sitemap, social previews, `llms.txt` and the links inside the concept sites (`scripts/finalize-concepts.ts` rewrites them after every build).
+If the site's address ever changes from `https://sahityaneupane.com.np`, update `url` in `content/site.ts` **or** set the `NEXT_PUBLIC_SITE_URL` build variable, then redeploy. This fixes canonical links, the sitemap, social previews, `llms.txt` and the links inside the concept sites (`scripts/finalize-concepts.ts` rewrites them after every build).
 
-## 4. Optional: custom domain
+## 4. Custom domain: sahityaneupane.com.np
 
-1. Buy a domain anywhere (Cloudflare Registrar sells at cost, no markup). Your old `sahityaneupane.com.np` also works if you still control it.
-2. In the Pages project: **Custom domains** → **Set up a custom domain** → follow the DNS steps. HTTPS is issued automatically and free.
-3. Update `NEXT_PUBLIC_SITE_URL` and redeploy.
+The site's address is `https://sahityaneupane.com.np` (set in `content/site.ts`). How it's wired:
+
+1. The domain's DNS lives in Cloudflare (free plan). At register.com.np the domain's nameservers are set to the two Cloudflare nameservers shown in the Cloudflare dashboard under the domain's **Overview**. The .np registry approves nameserver changes by hand, which can take up to a day.
+2. The Cloudflare project serving the site has `sahityaneupane.com.np` and `www.sahityaneupane.com.np` attached as custom domains, so HTTPS certificates are issued automatically and free.
+3. `www` redirects to the bare domain.
+
+Before this move the domain pointed at the old portfolio on Vercel. Nothing else (email etc.) used the domain.
 
 ## 5. Optional: Google Search Console
 
